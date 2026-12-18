@@ -4,26 +4,17 @@
   "source": "Yahoo Finance chart API via GitHub Actions",
   "range": "3mo",
   "interval": "1d",
-  "updatedAt": "2026-12-18 16:15 UTC",
+  "updatedAt": "2026-12-18 21:09 UTC",
   "latest": {
     "time": 1797604200,
     "date": "2026/12/18",
     "open": 32.98,
-    "high": 33.07,
+    "high": 33.66,
     "low": 32.3,
-    "close": 32.935,
-    "volume": 2354475
+    "close": 33.45,
+    "volume": 6402306
   },
   "rows": [
-    {
-      "time": 1789738200,
-      "date": "2026/09/18",
-      "open": 40.35,
-      "high": 41.63,
-      "low": 39.98,
-      "close": 41.63,
-      "volume": 19273900
-    },
     {
       "time": 1789997400,
       "date": "2026/09/21",
@@ -589,16 +580,16 @@
       "high": 34.04,
       "low": 32.5,
       "close": 33.84,
-      "volume": 11508700
+      "volume": 11530100
     },
     {
       "time": 1797604200,
       "date": "2026/12/18",
       "open": 32.98,
-      "high": 33.07,
+      "high": 33.66,
       "low": 32.3,
-      "close": 32.935,
-      "volume": 2354475
+      "close": 33.45,
+      "volume": 6402306
     }
   ]
 }
