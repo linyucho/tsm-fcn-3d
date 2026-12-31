@@ -4,7 +4,7 @@
   "source": "Yahoo Finance chart API via GitHub Actions",
   "range": "1y",
   "interval": "1d",
-  "updatedAt": "2026-12-31 02:44 UTC",
+  "updatedAt": "2026-12-31 11:00 UTC",
   "latest": {
     "time": 1798641000,
     "date": "2026/12/30",
